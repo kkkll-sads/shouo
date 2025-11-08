@@ -1,0 +1,88 @@
+// 树拍易购用户登录日志文件
+// 自动生成时间: 2025/11/6 16:01:31
+// 文件说明: 记录所有用户的登录活动日志
+// 数据结构: 登录记录数组，按时间顺序记录每次登录
+
+
+// 登录日志字段说明:
+// - user_id: 用户ID
+// - username: 用户名
+// - mobile: 手机号
+// - login_type: 登录类型（password=密码登录，sms=验证码登录）
+// - login_timestamp: 登录时间戳
+// - login_time: 登录时间（ISO格式）
+// - device_info: 设备信息
+// - ip_address: IP地址
+
+[
+  {
+    "user_id": 5868314,
+    "username": "16223053510",
+    "mobile": "16223053510",
+    "login_type": "password",
+    "login_timestamp": 1761737697531,
+    "login_time": "2025-10-29T11:34:57.531Z",
+    "device_info": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36",
+    "ip_address": "::1"
+  },
+  {
+    "user_id": 5868305,
+    "username": "13044450063",
+    "mobile": "13044450063",
+    "login_type": "password",
+    "login_timestamp": 1761737898278,
+    "login_time": "2025-10-29T11:38:18.278Z",
+    "device_info": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36",
+    "ip_address": "::1"
+  },
+  {
+    "user_id": 5868246,
+    "username": "16223054421",
+    "mobile": "16223054421",
+    "login_type": "password",
+    "login_timestamp": 1762052664663,
+    "login_time": "2025-11-02T03:04:24.663Z",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "ip_address": "::1"
+  },
+  {
+    "user_id": 5868246,
+    "username": "16223054421",
+    "mobile": "16223054421",
+    "login_type": "password",
+    "login_timestamp": 1762052684580,
+    "login_time": "2025-11-02T03:04:44.580Z",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "ip_address": "::1"
+  },
+  {
+    "user_id": 2881083,
+    "username": "18221293639",
+    "mobile": "18221293639",
+    "login_type": "password",
+    "login_timestamp": 1762052712819,
+    "login_time": "2025-11-02T03:05:12.819Z",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "ip_address": "::1"
+  },
+  {
+    "user_id": 5868246,
+    "username": "16223054421",
+    "mobile": "16223054421",
+    "login_type": "register",
+    "login_timestamp": 1762053453638,
+    "login_time": "2025-11-02T03:17:33.638Z",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "ip_address": "::ffff:127.0.0.1"
+  },
+  {
+    "user_id": 5868225,
+    "username": "17028129202",
+    "mobile": "17028129202",
+    "login_type": "password",
+    "login_timestamp": 1762416091816,
+    "login_time": "2025-11-06T08:01:31.816Z",
+    "device_info": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36",
+    "ip_address": "::ffff:127.0.0.1"
+  }
+]

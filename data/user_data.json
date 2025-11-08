@@ -1,0 +1,2542 @@
+{
+  "2881083": {
+    "all_data": {
+      "results": {
+        "user_detail": {
+          "code": 1,
+          "msg": "获取成功！",
+          "data": {
+            "id": 2881083,
+            "group_id": 0,
+            "username": "18221293639",
+            "nickname": "182****3639",
+            "password": "101bc5fb5272fd958cb9916005a1380e",
+            "salt": "BAgnP2",
+            "email": "",
+            "mobile": "18221293639",
+            "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+            "level": 0,
+            "gender": 0,
+            "birthday": null,
+            "bio": "",
+            "money": "0.00",
+            "score": 0,
+            "credit": "0.0000",
+            "cash": "0.00",
+            "bindshop": 78692,
+            "bindtime": 1749036995,
+            "recommend": 0,
+            "agent": 0,
+            "agent_area": "",
+            "province_id": 0,
+            "city_id": 0,
+            "area_id": 0,
+            "submchid": "",
+            "wxSubMchId": "",
+            "lstypes": "1",
+            "recommend_id": 0,
+            "successions": 1,
+            "maxsuccessions": 1,
+            "prevtime": 1755177174,
+            "logintime": 1761865243,
+            "loginip": "117.135.94.53",
+            "loginfailure": 0,
+            "joinip": "100.122.22.215",
+            "jointime": 1746447552,
+            "createtime": 1746447552,
+            "updatetime": 1761865243,
+            "token": "51892204-6deb-47a1-bcf2-cf231f51e96c",
+            "status": "normal",
+            "verification": {
+              "email": 0,
+              "mobile": 0
+            },
+            "market_cash": "0.00",
+            "is_change": 0,
+            "is_tmp": 0,
+            "platform": "",
+            "zfbSubMchId": "",
+            "freeze": "0.00",
+            "bind_from_type": 4,
+            "is_auth": 0,
+            "idcard_front_image": null,
+            "idcard_back_image": null,
+            "idcard": null,
+            "realname": null,
+            "tree_coin": 0,
+            "follows": 0,
+            "fans": 0,
+            "is_xwup": 0,
+            "auth_openid": "",
+            "hks_openid": "",
+            "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDQ3MTMsInVzZXJfaWQiOjI4ODEwODMsInB3ZCI6IjEwMWJjNWZiNTI3MmZkOTU4Y2I5OTE2MDA1YTEzODBlIn0.OQjkIBmtS3U5mb16jFKg-bFPBK2-h4lY2fZt8wMEYtY",
+            "url": "/u/2881083"
+          },
+          "time": 1762052713
+        },
+        "property_my": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "wait_total": "0",
+              "wait_money": "0.00",
+              "wait_cash": "0.00",
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1762012800,
+                "end": 1762099200
+              },
+              "yesterday": {
+                "begin": 1761926400,
+                "end": 1762012800
+              },
+              "month": {
+                "begin": 1761926400,
+                "end": 1764518399
+              }
+            }
+          },
+          "time": 1762052713
+        },
+        "property_detail": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1762012800,
+                "end": 1762099200
+              },
+              "yesterday": {
+                "begin": 1761926400,
+                "end": 1762012800
+              },
+              "month": {
+                "begin": 1761926400,
+                "end": 1764518399
+              }
+            }
+          },
+          "time": 1762052714
+        },
+        "pay_log_share": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1762052714
+        },
+        "pay_log_agent": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1762052714
+        },
+        "cash_order": {
+          "code": 1,
+          "msg": "操作成功",
+          "time": "1762052715",
+          "data": {
+            "list": [],
+            "page": "1"
+          }
+        },
+        "live_order": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1762052715
+        },
+        "recommend_shop": {
+          "code": 1,
+          "msg": "ok",
+          "time": "1762052716",
+          "data": {
+            "list": [],
+            "total": 0
+          }
+        },
+        "live_user_auth": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "is_auth": 0,
+            "realname": "",
+            "idcard": "",
+            "url": "/u/"
+          },
+          "time": 1762052716
+        }
+      },
+      "errors": {},
+      "collected_at": "2025-11-02T03:05:16.082Z",
+      "total_apis": 9,
+      "success_count": 9,
+      "error_count": 0
+    },
+    "loginHistory": [
+      {
+        "timestamp": "2025-11-02T03:05:16.085Z",
+        "data": {
+          "results": {
+            "user_detail": {
+              "code": 1,
+              "msg": "获取成功！",
+              "data": {
+                "id": 2881083,
+                "group_id": 0,
+                "username": "18221293639",
+                "nickname": "182****3639",
+                "password": "101bc5fb5272fd958cb9916005a1380e",
+                "salt": "BAgnP2",
+                "email": "",
+                "mobile": "18221293639",
+                "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+                "level": 0,
+                "gender": 0,
+                "birthday": null,
+                "bio": "",
+                "money": "0.00",
+                "score": 0,
+                "credit": "0.0000",
+                "cash": "0.00",
+                "bindshop": 78692,
+                "bindtime": 1749036995,
+                "recommend": 0,
+                "agent": 0,
+                "agent_area": "",
+                "province_id": 0,
+                "city_id": 0,
+                "area_id": 0,
+                "submchid": "",
+                "wxSubMchId": "",
+                "lstypes": "1",
+                "recommend_id": 0,
+                "successions": 1,
+                "maxsuccessions": 1,
+                "prevtime": 1755177174,
+                "logintime": 1761865243,
+                "loginip": "117.135.94.53",
+                "loginfailure": 0,
+                "joinip": "100.122.22.215",
+                "jointime": 1746447552,
+                "createtime": 1746447552,
+                "updatetime": 1761865243,
+                "token": "51892204-6deb-47a1-bcf2-cf231f51e96c",
+                "status": "normal",
+                "verification": {
+                  "email": 0,
+                  "mobile": 0
+                },
+                "market_cash": "0.00",
+                "is_change": 0,
+                "is_tmp": 0,
+                "platform": "",
+                "zfbSubMchId": "",
+                "freeze": "0.00",
+                "bind_from_type": 4,
+                "is_auth": 0,
+                "idcard_front_image": null,
+                "idcard_back_image": null,
+                "idcard": null,
+                "realname": null,
+                "tree_coin": 0,
+                "follows": 0,
+                "fans": 0,
+                "is_xwup": 0,
+                "auth_openid": "",
+                "hks_openid": "",
+                "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDQ3MTMsInVzZXJfaWQiOjI4ODEwODMsInB3ZCI6IjEwMWJjNWZiNTI3MmZkOTU4Y2I5OTE2MDA1YTEzODBlIn0.OQjkIBmtS3U5mb16jFKg-bFPBK2-h4lY2fZt8wMEYtY",
+                "url": "/u/2881083"
+              },
+              "time": 1762052713
+            },
+            "property_my": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "wait_total": "0",
+                  "wait_money": "0.00",
+                  "wait_cash": "0.00",
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762052713
+            },
+            "property_detail": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762052714
+            },
+            "pay_log_share": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052714
+            },
+            "pay_log_agent": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052714
+            },
+            "cash_order": {
+              "code": 1,
+              "msg": "操作成功",
+              "time": "1762052715",
+              "data": {
+                "list": [],
+                "page": "1"
+              }
+            },
+            "live_order": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052715
+            },
+            "recommend_shop": {
+              "code": 1,
+              "msg": "ok",
+              "time": "1762052716",
+              "data": {
+                "list": [],
+                "total": 0
+              }
+            },
+            "live_user_auth": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "is_auth": 0,
+                "realname": "",
+                "idcard": "",
+                "url": "/u/"
+              },
+              "time": 1762052716
+            }
+          },
+          "errors": {},
+          "collected_at": "2025-11-02T03:05:16.082Z",
+          "total_apis": 9,
+          "success_count": 9,
+          "error_count": 0
+        }
+      }
+    ],
+    "lastUpdated": "2025-11-02T03:05:16.085Z",
+    "totalLogins": 1,
+    "firstLogin": "2025-11-02T03:05:16.085Z"
+  },
+  "5868246": {
+    "all_data": {
+      "results": {
+        "user_detail": {
+          "code": 1,
+          "msg": "获取成功！",
+          "data": {
+            "id": 5868246,
+            "group_id": 0,
+            "username": "16223054421",
+            "nickname": "娴嬭瘯鐢ㄦ埛2",
+            "password": "0e88cbbb89f06d0704d7291e44e23cc2",
+            "salt": "b9jQ60",
+            "email": "",
+            "mobile": "16223054421",
+            "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+            "level": 0,
+            "gender": 0,
+            "birthday": null,
+            "bio": "",
+            "money": "0.00",
+            "score": 0,
+            "credit": "0.0000",
+            "cash": "0.00",
+            "bindshop": 0,
+            "bindtime": 0,
+            "recommend": 0,
+            "agent": 0,
+            "agent_area": "",
+            "province_id": 0,
+            "city_id": 0,
+            "area_id": 0,
+            "submchid": "",
+            "wxSubMchId": "",
+            "lstypes": "1",
+            "recommend_id": 0,
+            "successions": 1,
+            "maxsuccessions": 1,
+            "prevtime": 1760840532,
+            "logintime": 1762052647,
+            "loginip": "45.201.141.219",
+            "loginfailure": 0,
+            "joinip": "45.201.141.219",
+            "jointime": 1760840521,
+            "createtime": 1760840521,
+            "updatetime": 1762052647,
+            "token": "3af0f8d3-ed69-41d7-adc9-cbeaf2af2c3c",
+            "status": "normal",
+            "verification": {
+              "email": 0,
+              "mobile": 0
+            },
+            "market_cash": "0.00",
+            "is_change": 0,
+            "is_tmp": 0,
+            "platform": "",
+            "zfbSubMchId": "",
+            "freeze": "0.00",
+            "bind_from_type": 0,
+            "is_auth": 0,
+            "idcard_front_image": null,
+            "idcard_back_image": null,
+            "idcard": null,
+            "realname": null,
+            "tree_coin": 0,
+            "follows": 0,
+            "fans": 0,
+            "is_xwup": 0,
+            "auth_openid": "",
+            "hks_openid": "",
+            "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDU0NTQsInVzZXJfaWQiOjU4NjgyNDYsInB3ZCI6IjBlODhjYmJiODlmMDZkMDcwNGQ3MjkxZTQ0ZTIzY2MyIn0.cOnxPssjlXbGJuQAZWQKEmklpOtDWpLJKUqrw0QgmD4",
+            "url": "/u/5868246"
+          },
+          "time": 1762053454
+        },
+        "property_my": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "wait_total": "0",
+              "wait_money": "0.00",
+              "wait_cash": "0.00",
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1762012800,
+                "end": 1762099200
+              },
+              "yesterday": {
+                "begin": 1761926400,
+                "end": 1762012800
+              },
+              "month": {
+                "begin": 1761926400,
+                "end": 1764518399
+              }
+            }
+          },
+          "time": 1762053455
+        },
+        "property_detail": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1762012800,
+                "end": 1762099200
+              },
+              "yesterday": {
+                "begin": 1761926400,
+                "end": 1762012800
+              },
+              "month": {
+                "begin": 1761926400,
+                "end": 1764518399
+              }
+            }
+          },
+          "time": 1762053455
+        },
+        "pay_log_share": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1762053455
+        },
+        "pay_log_agent": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1762053456
+        },
+        "cash_order": {
+          "code": 1,
+          "msg": "操作成功",
+          "time": "1762053457",
+          "data": {
+            "list": [],
+            "page": "1"
+          }
+        },
+        "live_order": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1762053457
+        },
+        "recommend_shop": {
+          "code": 1,
+          "msg": "ok",
+          "time": "1762053457",
+          "data": {
+            "list": [],
+            "total": 0
+          }
+        },
+        "live_user_auth": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "is_auth": 0,
+            "realname": "",
+            "idcard": "",
+            "url": "/u/"
+          },
+          "time": 1762053458
+        }
+      },
+      "errors": {},
+      "collected_at": "2025-11-02T03:17:38.132Z",
+      "total_apis": 9,
+      "success_count": 9,
+      "error_count": 0
+    },
+    "loginHistory": [
+      {
+        "timestamp": "2025-11-02T03:04:29.642Z",
+        "data": {
+          "results": {
+            "user_detail": {
+              "code": 1,
+              "msg": "获取成功！",
+              "data": {
+                "id": 5868246,
+                "group_id": 0,
+                "username": "16223054421",
+                "nickname": "娴嬭瘯鐢ㄦ埛2",
+                "password": "0e88cbbb89f06d0704d7291e44e23cc2",
+                "salt": "b9jQ60",
+                "email": "",
+                "mobile": "16223054421",
+                "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+                "level": 0,
+                "gender": 0,
+                "birthday": null,
+                "bio": "",
+                "money": "0.00",
+                "score": 0,
+                "credit": "0.0000",
+                "cash": "0.00",
+                "bindshop": 0,
+                "bindtime": 0,
+                "recommend": 0,
+                "agent": 0,
+                "agent_area": "",
+                "province_id": 0,
+                "city_id": 0,
+                "area_id": 0,
+                "submchid": "",
+                "wxSubMchId": "",
+                "lstypes": "1",
+                "recommend_id": 0,
+                "successions": 1,
+                "maxsuccessions": 1,
+                "prevtime": 1760840532,
+                "logintime": 1762052647,
+                "loginip": "45.201.141.219",
+                "loginfailure": 0,
+                "joinip": "45.201.141.219",
+                "jointime": 1760840521,
+                "createtime": 1760840521,
+                "updatetime": 1762052647,
+                "token": "5f7f1732-dc44-406b-9d78-edcb7be50daf",
+                "status": "normal",
+                "verification": {
+                  "email": 0,
+                  "mobile": 0
+                },
+                "market_cash": "0.00",
+                "is_change": 0,
+                "is_tmp": 0,
+                "platform": "",
+                "zfbSubMchId": "",
+                "freeze": "0.00",
+                "bind_from_type": 0,
+                "is_auth": 0,
+                "idcard_front_image": null,
+                "idcard_back_image": null,
+                "idcard": null,
+                "realname": null,
+                "tree_coin": 0,
+                "follows": 0,
+                "fans": 0,
+                "is_xwup": 0,
+                "auth_openid": "",
+                "hks_openid": "",
+                "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDQ2NjUsInVzZXJfaWQiOjU4NjgyNDYsInB3ZCI6IjBlODhjYmJiODlmMDZkMDcwNGQ3MjkxZTQ0ZTIzY2MyIn0.yJkhl6WrhVEZEP064H8XC2vgVFAl8aWHRXHgZjTdjFg",
+                "url": "/u/5868246"
+              },
+              "time": 1762052665
+            },
+            "property_my": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "wait_total": "0",
+                  "wait_money": "0.00",
+                  "wait_cash": "0.00",
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762052666
+            },
+            "property_detail": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762052666
+            },
+            "pay_log_share": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052666
+            },
+            "pay_log_agent": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052666
+            },
+            "cash_order": {
+              "code": 1,
+              "msg": "操作成功",
+              "time": "1762052668",
+              "data": {
+                "list": [],
+                "page": "1"
+              }
+            },
+            "live_order": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052669
+            },
+            "recommend_shop": {
+              "code": 1,
+              "msg": "ok",
+              "time": "1762052669",
+              "data": {
+                "list": [],
+                "total": 0
+              }
+            },
+            "live_user_auth": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "is_auth": 0,
+                "realname": "",
+                "idcard": "",
+                "url": "/u/"
+              },
+              "time": 1762052670
+            }
+          },
+          "errors": {},
+          "collected_at": "2025-11-02T03:04:29.639Z",
+          "total_apis": 9,
+          "success_count": 9,
+          "error_count": 0
+        }
+      },
+      {
+        "timestamp": "2025-11-02T03:04:47.895Z",
+        "data": {
+          "results": {
+            "user_detail": {
+              "code": 1,
+              "msg": "获取成功！",
+              "data": {
+                "id": 5868246,
+                "group_id": 0,
+                "username": "16223054421",
+                "nickname": "娴嬭瘯鐢ㄦ埛2",
+                "password": "0e88cbbb89f06d0704d7291e44e23cc2",
+                "salt": "b9jQ60",
+                "email": "",
+                "mobile": "16223054421",
+                "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+                "level": 0,
+                "gender": 0,
+                "birthday": null,
+                "bio": "",
+                "money": "0.00",
+                "score": 0,
+                "credit": "0.0000",
+                "cash": "0.00",
+                "bindshop": 0,
+                "bindtime": 0,
+                "recommend": 0,
+                "agent": 0,
+                "agent_area": "",
+                "province_id": 0,
+                "city_id": 0,
+                "area_id": 0,
+                "submchid": "",
+                "wxSubMchId": "",
+                "lstypes": "1",
+                "recommend_id": 0,
+                "successions": 1,
+                "maxsuccessions": 1,
+                "prevtime": 1760840532,
+                "logintime": 1762052647,
+                "loginip": "45.201.141.219",
+                "loginfailure": 0,
+                "joinip": "45.201.141.219",
+                "jointime": 1760840521,
+                "createtime": 1760840521,
+                "updatetime": 1762052647,
+                "token": "9d870eed-b065-4631-9fa8-9e83bbb94ab6",
+                "status": "normal",
+                "verification": {
+                  "email": 0,
+                  "mobile": 0
+                },
+                "market_cash": "0.00",
+                "is_change": 0,
+                "is_tmp": 0,
+                "platform": "",
+                "zfbSubMchId": "",
+                "freeze": "0.00",
+                "bind_from_type": 0,
+                "is_auth": 0,
+                "idcard_front_image": null,
+                "idcard_back_image": null,
+                "idcard": null,
+                "realname": null,
+                "tree_coin": 0,
+                "follows": 0,
+                "fans": 0,
+                "is_xwup": 0,
+                "auth_openid": "",
+                "hks_openid": "",
+                "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDQ2ODUsInVzZXJfaWQiOjU4NjgyNDYsInB3ZCI6IjBlODhjYmJiODlmMDZkMDcwNGQ3MjkxZTQ0ZTIzY2MyIn0.0EzWAzzRVKveodor-DL_GIG5wHr8V4f5zh5Rp12NsAk",
+                "url": "/u/5868246"
+              },
+              "time": 1762052685
+            },
+            "property_my": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "wait_total": "0",
+                  "wait_money": "0.00",
+                  "wait_cash": "0.00",
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762052685
+            },
+            "property_detail": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762052685
+            },
+            "pay_log_share": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052686
+            },
+            "pay_log_agent": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052686
+            },
+            "cash_order": {
+              "code": 1,
+              "msg": "操作成功",
+              "time": "1762052687",
+              "data": {
+                "list": [],
+                "page": "1"
+              }
+            },
+            "live_order": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762052687
+            },
+            "recommend_shop": {
+              "code": 1,
+              "msg": "ok",
+              "time": "1762052688",
+              "data": {
+                "list": [],
+                "total": 0
+              }
+            },
+            "live_user_auth": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "is_auth": 0,
+                "realname": "",
+                "idcard": "",
+                "url": "/u/"
+              },
+              "time": 1762052688
+            }
+          },
+          "errors": {},
+          "collected_at": "2025-11-02T03:04:47.890Z",
+          "total_apis": 9,
+          "success_count": 9,
+          "error_count": 0
+        }
+      },
+      {
+        "timestamp": "2025-11-02T03:17:38.136Z",
+        "data": {
+          "results": {
+            "user_detail": {
+              "code": 1,
+              "msg": "获取成功！",
+              "data": {
+                "id": 5868246,
+                "group_id": 0,
+                "username": "16223054421",
+                "nickname": "娴嬭瘯鐢ㄦ埛2",
+                "password": "0e88cbbb89f06d0704d7291e44e23cc2",
+                "salt": "b9jQ60",
+                "email": "",
+                "mobile": "16223054421",
+                "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+                "level": 0,
+                "gender": 0,
+                "birthday": null,
+                "bio": "",
+                "money": "0.00",
+                "score": 0,
+                "credit": "0.0000",
+                "cash": "0.00",
+                "bindshop": 0,
+                "bindtime": 0,
+                "recommend": 0,
+                "agent": 0,
+                "agent_area": "",
+                "province_id": 0,
+                "city_id": 0,
+                "area_id": 0,
+                "submchid": "",
+                "wxSubMchId": "",
+                "lstypes": "1",
+                "recommend_id": 0,
+                "successions": 1,
+                "maxsuccessions": 1,
+                "prevtime": 1760840532,
+                "logintime": 1762052647,
+                "loginip": "45.201.141.219",
+                "loginfailure": 0,
+                "joinip": "45.201.141.219",
+                "jointime": 1760840521,
+                "createtime": 1760840521,
+                "updatetime": 1762052647,
+                "token": "3af0f8d3-ed69-41d7-adc9-cbeaf2af2c3c",
+                "status": "normal",
+                "verification": {
+                  "email": 0,
+                  "mobile": 0
+                },
+                "market_cash": "0.00",
+                "is_change": 0,
+                "is_tmp": 0,
+                "platform": "",
+                "zfbSubMchId": "",
+                "freeze": "0.00",
+                "bind_from_type": 0,
+                "is_auth": 0,
+                "idcard_front_image": null,
+                "idcard_back_image": null,
+                "idcard": null,
+                "realname": null,
+                "tree_coin": 0,
+                "follows": 0,
+                "fans": 0,
+                "is_xwup": 0,
+                "auth_openid": "",
+                "hks_openid": "",
+                "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDU0NTQsInVzZXJfaWQiOjU4NjgyNDYsInB3ZCI6IjBlODhjYmJiODlmMDZkMDcwNGQ3MjkxZTQ0ZTIzY2MyIn0.cOnxPssjlXbGJuQAZWQKEmklpOtDWpLJKUqrw0QgmD4",
+                "url": "/u/5868246"
+              },
+              "time": 1762053454
+            },
+            "property_my": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "wait_total": "0",
+                  "wait_money": "0.00",
+                  "wait_cash": "0.00",
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762053455
+            },
+            "property_detail": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1762012800,
+                    "end": 1762099200
+                  },
+                  "yesterday": {
+                    "begin": 1761926400,
+                    "end": 1762012800
+                  },
+                  "month": {
+                    "begin": 1761926400,
+                    "end": 1764518399
+                  }
+                }
+              },
+              "time": 1762053455
+            },
+            "pay_log_share": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762053455
+            },
+            "pay_log_agent": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762053456
+            },
+            "cash_order": {
+              "code": 1,
+              "msg": "操作成功",
+              "time": "1762053457",
+              "data": {
+                "list": [],
+                "page": "1"
+              }
+            },
+            "live_order": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1762053457
+            },
+            "recommend_shop": {
+              "code": 1,
+              "msg": "ok",
+              "time": "1762053457",
+              "data": {
+                "list": [],
+                "total": 0
+              }
+            },
+            "live_user_auth": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "is_auth": 0,
+                "realname": "",
+                "idcard": "",
+                "url": "/u/"
+              },
+              "time": 1762053458
+            }
+          },
+          "errors": {},
+          "collected_at": "2025-11-02T03:17:38.132Z",
+          "total_apis": 9,
+          "success_count": 9,
+          "error_count": 0
+        }
+      }
+    ],
+    "lastUpdated": "2025-11-02T03:17:38.136Z",
+    "totalLogins": 3,
+    "firstLogin": "2025-11-02T03:04:29.642Z"
+  },
+  "5868305": {
+    "all_data": {
+      "results": {
+        "user_detail": {
+          "code": 1,
+          "msg": "获取成功！",
+          "data": {
+            "id": 5868305,
+            "group_id": 0,
+            "username": "13044450063",
+            "nickname": "树拍易购群管家211",
+            "password": "aa0eb2608c373dc539f25617a5491b6d",
+            "salt": "2h0sNv",
+            "email": "",
+            "mobile": "13044450063",
+            "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+            "level": 0,
+            "gender": 0,
+            "birthday": null,
+            "bio": "",
+            "money": "0.00",
+            "score": 0,
+            "credit": "0.0000",
+            "cash": "0.00",
+            "bindshop": 0,
+            "bindtime": 0,
+            "recommend": 0,
+            "agent": 0,
+            "agent_area": "",
+            "province_id": 0,
+            "city_id": 0,
+            "area_id": 0,
+            "submchid": "",
+            "wxSubMchId": "",
+            "lstypes": "1",
+            "recommend_id": 0,
+            "successions": 1,
+            "maxsuccessions": 1,
+            "prevtime": 1760844882,
+            "logintime": 1760844894,
+            "loginip": "45.201.141.219",
+            "loginfailure": 0,
+            "joinip": "45.201.141.219",
+            "jointime": 1760844882,
+            "createtime": 1760844882,
+            "updatetime": 1760844894,
+            "token": "178bc8d6-26fb-4a69-9351-7508f703432d",
+            "status": "normal",
+            "verification": {
+              "email": 0,
+              "mobile": 0
+            },
+            "market_cash": "0.00",
+            "is_change": 0,
+            "is_tmp": 0,
+            "platform": "",
+            "zfbSubMchId": "",
+            "freeze": "0.00",
+            "bind_from_type": 0,
+            "is_auth": 0,
+            "idcard_front_image": null,
+            "idcard_back_image": null,
+            "idcard": null,
+            "realname": null,
+            "tree_coin": 0,
+            "follows": 0,
+            "fans": 0,
+            "is_xwup": 0,
+            "auth_openid": "",
+            "hks_openid": "",
+            "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk4OTksInVzZXJfaWQiOjU4NjgzMDUsInB3ZCI6ImFhMGViMjYwOGMzNzNkYzUzOWYyNTYxN2E1NDkxYjZkIn0.akf78EdfSiWmvIup2yRJ7oB_-yjhXeyEbwA0m5_iijM",
+            "url": "/u/5868305"
+          },
+          "time": 1761737899
+        },
+        "property_my": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "wait_total": "0",
+              "wait_money": "0.00",
+              "wait_cash": "0.00",
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1761667200,
+                "end": 1761753600
+              },
+              "yesterday": {
+                "begin": 1761580800,
+                "end": 1761667200
+              },
+              "month": {
+                "begin": 1759248000,
+                "end": 1761926399
+              }
+            }
+          },
+          "time": 1761737900
+        },
+        "property_detail": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1761667200,
+                "end": 1761753600
+              },
+              "yesterday": {
+                "begin": 1761580800,
+                "end": 1761667200
+              },
+              "month": {
+                "begin": 1759248000,
+                "end": 1761926399
+              }
+            }
+          },
+          "time": 1761737900
+        },
+        "pay_log_share": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737900
+        },
+        "pay_log_agent": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737901
+        },
+        "cash_order": {
+          "code": 1,
+          "msg": "操作成功",
+          "time": "1761737902",
+          "data": {
+            "list": [],
+            "page": "1"
+          }
+        },
+        "live_order": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737902
+        },
+        "recommend_shop": {
+          "code": 1,
+          "msg": "ok",
+          "time": "1761737903",
+          "data": {
+            "list": [],
+            "total": 0
+          }
+        },
+        "live_user_auth": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "is_auth": 0,
+            "realname": "",
+            "idcard": "",
+            "url": "/u/"
+          },
+          "time": 1761737903
+        }
+      },
+      "errors": {},
+      "collected_at": "2025-10-29T11:38:22.182Z",
+      "total_apis": 9,
+      "success_count": 9,
+      "error_count": 0
+    },
+    "loginHistory": [
+      {
+        "timestamp": "2025-10-29T11:38:22.185Z",
+        "data": {
+          "results": {
+            "user_detail": {
+              "code": 1,
+              "msg": "获取成功！",
+              "data": {
+                "id": 5868305,
+                "group_id": 0,
+                "username": "13044450063",
+                "nickname": "树拍易购群管家211",
+                "password": "aa0eb2608c373dc539f25617a5491b6d",
+                "salt": "2h0sNv",
+                "email": "",
+                "mobile": "13044450063",
+                "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+                "level": 0,
+                "gender": 0,
+                "birthday": null,
+                "bio": "",
+                "money": "0.00",
+                "score": 0,
+                "credit": "0.0000",
+                "cash": "0.00",
+                "bindshop": 0,
+                "bindtime": 0,
+                "recommend": 0,
+                "agent": 0,
+                "agent_area": "",
+                "province_id": 0,
+                "city_id": 0,
+                "area_id": 0,
+                "submchid": "",
+                "wxSubMchId": "",
+                "lstypes": "1",
+                "recommend_id": 0,
+                "successions": 1,
+                "maxsuccessions": 1,
+                "prevtime": 1760844882,
+                "logintime": 1760844894,
+                "loginip": "45.201.141.219",
+                "loginfailure": 0,
+                "joinip": "45.201.141.219",
+                "jointime": 1760844882,
+                "createtime": 1760844882,
+                "updatetime": 1760844894,
+                "token": "178bc8d6-26fb-4a69-9351-7508f703432d",
+                "status": "normal",
+                "verification": {
+                  "email": 0,
+                  "mobile": 0
+                },
+                "market_cash": "0.00",
+                "is_change": 0,
+                "is_tmp": 0,
+                "platform": "",
+                "zfbSubMchId": "",
+                "freeze": "0.00",
+                "bind_from_type": 0,
+                "is_auth": 0,
+                "idcard_front_image": null,
+                "idcard_back_image": null,
+                "idcard": null,
+                "realname": null,
+                "tree_coin": 0,
+                "follows": 0,
+                "fans": 0,
+                "is_xwup": 0,
+                "auth_openid": "",
+                "hks_openid": "",
+                "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk4OTksInVzZXJfaWQiOjU4NjgzMDUsInB3ZCI6ImFhMGViMjYwOGMzNzNkYzUzOWYyNTYxN2E1NDkxYjZkIn0.akf78EdfSiWmvIup2yRJ7oB_-yjhXeyEbwA0m5_iijM",
+                "url": "/u/5868305"
+              },
+              "time": 1761737899
+            },
+            "property_my": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "wait_total": "0",
+                  "wait_money": "0.00",
+                  "wait_cash": "0.00",
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1761667200,
+                    "end": 1761753600
+                  },
+                  "yesterday": {
+                    "begin": 1761580800,
+                    "end": 1761667200
+                  },
+                  "month": {
+                    "begin": 1759248000,
+                    "end": 1761926399
+                  }
+                }
+              },
+              "time": 1761737900
+            },
+            "property_detail": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1761667200,
+                    "end": 1761753600
+                  },
+                  "yesterday": {
+                    "begin": 1761580800,
+                    "end": 1761667200
+                  },
+                  "month": {
+                    "begin": 1759248000,
+                    "end": 1761926399
+                  }
+                }
+              },
+              "time": 1761737900
+            },
+            "pay_log_share": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737900
+            },
+            "pay_log_agent": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737901
+            },
+            "cash_order": {
+              "code": 1,
+              "msg": "操作成功",
+              "time": "1761737902",
+              "data": {
+                "list": [],
+                "page": "1"
+              }
+            },
+            "live_order": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737902
+            },
+            "recommend_shop": {
+              "code": 1,
+              "msg": "ok",
+              "time": "1761737903",
+              "data": {
+                "list": [],
+                "total": 0
+              }
+            },
+            "live_user_auth": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "is_auth": 0,
+                "realname": "",
+                "idcard": "",
+                "url": "/u/"
+              },
+              "time": 1761737903
+            }
+          },
+          "errors": {},
+          "collected_at": "2025-10-29T11:38:22.182Z",
+          "total_apis": 9,
+          "success_count": 9,
+          "error_count": 0
+        }
+      }
+    ],
+    "lastUpdated": "2025-10-29T11:38:22.185Z",
+    "totalLogins": 1,
+    "firstLogin": "2025-10-29T11:38:22.185Z"
+  },
+  "5868314": {
+    "all_data": {
+      "results": {
+        "user_detail": {
+          "code": 1,
+          "msg": "获取成功！",
+          "data": {
+            "id": 5868314,
+            "group_id": 0,
+            "username": "16223053510",
+            "nickname": "树拍易购群管家311",
+            "password": "cf883c7bc96f74b03f5cd634a9b7d562",
+            "salt": "nr2T4H",
+            "email": "",
+            "mobile": "16223053510",
+            "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+            "level": 0,
+            "gender": 0,
+            "birthday": null,
+            "bio": "",
+            "money": "0.00",
+            "score": 0,
+            "credit": "0.0000",
+            "cash": "0.00",
+            "bindshop": 0,
+            "bindtime": 0,
+            "recommend": 0,
+            "agent": 0,
+            "agent_area": "",
+            "province_id": 0,
+            "city_id": 0,
+            "area_id": 0,
+            "submchid": "",
+            "wxSubMchId": "",
+            "lstypes": "1",
+            "recommend_id": 0,
+            "successions": 1,
+            "maxsuccessions": 1,
+            "prevtime": 1760845525,
+            "logintime": 1760845538,
+            "loginip": "45.201.141.219",
+            "loginfailure": 0,
+            "joinip": "45.201.141.219",
+            "jointime": 1760845525,
+            "createtime": 1760845525,
+            "updatetime": 1760845538,
+            "token": "e528489a-ea5b-42c9-ae81-27e05ec592a2",
+            "status": "normal",
+            "verification": {
+              "email": 0,
+              "mobile": 0
+            },
+            "market_cash": "0.00",
+            "is_change": 0,
+            "is_tmp": 0,
+            "platform": "",
+            "zfbSubMchId": "",
+            "freeze": "0.00",
+            "bind_from_type": 0,
+            "is_auth": 0,
+            "idcard_front_image": null,
+            "idcard_back_image": null,
+            "idcard": null,
+            "realname": null,
+            "tree_coin": 0,
+            "follows": 0,
+            "fans": 0,
+            "is_xwup": 0,
+            "auth_openid": "",
+            "hks_openid": "",
+            "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk2OTksInVzZXJfaWQiOjU4NjgzMTQsInB3ZCI6ImNmODgzYzdiYzk2Zjc0YjAzZjVjZDYzNGE5YjdkNTYyIn0.IeqfBb91C1r1yqBpf04-az4C5xQj7-qfPOof1i3QwEw",
+            "url": "/u/5868314"
+          },
+          "time": 1761737699
+        },
+        "property_my": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "wait_total": "0",
+              "wait_money": "0.00",
+              "wait_cash": "0.00",
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1761667200,
+                "end": 1761753600
+              },
+              "yesterday": {
+                "begin": 1761580800,
+                "end": 1761667200
+              },
+              "month": {
+                "begin": 1759248000,
+                "end": 1761926399
+              }
+            }
+          },
+          "time": 1761737699
+        },
+        "property_detail": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1761667200,
+                "end": 1761753600
+              },
+              "yesterday": {
+                "begin": 1761580800,
+                "end": 1761667200
+              },
+              "month": {
+                "begin": 1759248000,
+                "end": 1761926399
+              }
+            }
+          },
+          "time": 1761737700
+        },
+        "pay_log_share": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737700
+        },
+        "pay_log_agent": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737700
+        },
+        "cash_order": {
+          "code": 1,
+          "msg": "操作成功",
+          "time": "1761737702",
+          "data": {
+            "list": [],
+            "page": "1"
+          }
+        },
+        "live_order": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737703
+        },
+        "recommend_shop": {
+          "code": 1,
+          "msg": "ok",
+          "time": "1761737704",
+          "data": {
+            "list": [],
+            "total": 0
+          }
+        },
+        "live_user_auth": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "is_auth": 0,
+            "realname": "",
+            "idcard": "",
+            "url": "/u/"
+          },
+          "time": 1761737704
+        }
+      },
+      "errors": {},
+      "collected_at": "2025-10-29T11:35:03.186Z",
+      "total_apis": 9,
+      "success_count": 9,
+      "error_count": 0
+    },
+    "loginHistory": [
+      {
+        "timestamp": "2025-10-29T11:35:03.188Z",
+        "data": {
+          "results": {
+            "user_detail": {
+              "code": 1,
+              "msg": "获取成功！",
+              "data": {
+                "id": 5868314,
+                "group_id": 0,
+                "username": "16223053510",
+                "nickname": "树拍易购群管家311",
+                "password": "cf883c7bc96f74b03f5cd634a9b7d562",
+                "salt": "nr2T4H",
+                "email": "",
+                "mobile": "16223053510",
+                "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+                "level": 0,
+                "gender": 0,
+                "birthday": null,
+                "bio": "",
+                "money": "0.00",
+                "score": 0,
+                "credit": "0.0000",
+                "cash": "0.00",
+                "bindshop": 0,
+                "bindtime": 0,
+                "recommend": 0,
+                "agent": 0,
+                "agent_area": "",
+                "province_id": 0,
+                "city_id": 0,
+                "area_id": 0,
+                "submchid": "",
+                "wxSubMchId": "",
+                "lstypes": "1",
+                "recommend_id": 0,
+                "successions": 1,
+                "maxsuccessions": 1,
+                "prevtime": 1760845525,
+                "logintime": 1760845538,
+                "loginip": "45.201.141.219",
+                "loginfailure": 0,
+                "joinip": "45.201.141.219",
+                "jointime": 1760845525,
+                "createtime": 1760845525,
+                "updatetime": 1760845538,
+                "token": "e528489a-ea5b-42c9-ae81-27e05ec592a2",
+                "status": "normal",
+                "verification": {
+                  "email": 0,
+                  "mobile": 0
+                },
+                "market_cash": "0.00",
+                "is_change": 0,
+                "is_tmp": 0,
+                "platform": "",
+                "zfbSubMchId": "",
+                "freeze": "0.00",
+                "bind_from_type": 0,
+                "is_auth": 0,
+                "idcard_front_image": null,
+                "idcard_back_image": null,
+                "idcard": null,
+                "realname": null,
+                "tree_coin": 0,
+                "follows": 0,
+                "fans": 0,
+                "is_xwup": 0,
+                "auth_openid": "",
+                "hks_openid": "",
+                "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk2OTksInVzZXJfaWQiOjU4NjgzMTQsInB3ZCI6ImNmODgzYzdiYzk2Zjc0YjAzZjVjZDYzNGE5YjdkNTYyIn0.IeqfBb91C1r1yqBpf04-az4C5xQj7-qfPOof1i3QwEw",
+                "url": "/u/5868314"
+              },
+              "time": 1761737699
+            },
+            "property_my": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "wait_total": "0",
+                  "wait_money": "0.00",
+                  "wait_cash": "0.00",
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1761667200,
+                    "end": 1761753600
+                  },
+                  "yesterday": {
+                    "begin": 1761580800,
+                    "end": 1761667200
+                  },
+                  "month": {
+                    "begin": 1759248000,
+                    "end": 1761926399
+                  }
+                }
+              },
+              "time": 1761737699
+            },
+            "property_detail": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1761667200,
+                    "end": 1761753600
+                  },
+                  "yesterday": {
+                    "begin": 1761580800,
+                    "end": 1761667200
+                  },
+                  "month": {
+                    "begin": 1759248000,
+                    "end": 1761926399
+                  }
+                }
+              },
+              "time": 1761737700
+            },
+            "pay_log_share": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737700
+            },
+            "pay_log_agent": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737700
+            },
+            "cash_order": {
+              "code": 1,
+              "msg": "操作成功",
+              "time": "1761737702",
+              "data": {
+                "list": [],
+                "page": "1"
+              }
+            },
+            "live_order": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737703
+            },
+            "recommend_shop": {
+              "code": 1,
+              "msg": "ok",
+              "time": "1761737704",
+              "data": {
+                "list": [],
+                "total": 0
+              }
+            },
+            "live_user_auth": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "is_auth": 0,
+                "realname": "",
+                "idcard": "",
+                "url": "/u/"
+              },
+              "time": 1761737704
+            }
+          },
+          "errors": {},
+          "collected_at": "2025-10-29T11:35:03.186Z",
+          "total_apis": 9,
+          "success_count": 9,
+          "error_count": 0
+        }
+      }
+    ],
+    "lastUpdated": "2025-10-29T11:35:03.188Z",
+    "totalLogins": 1,
+    "firstLogin": "2025-10-29T11:35:03.188Z"
+  },
+  "5868315": {
+    "all_data": {
+      "results": {
+        "user_detail": {
+          "code": 1,
+          "msg": "获取成功！",
+          "data": {
+            "id": 5868315,
+            "group_id": 0,
+            "username": "16223055732",
+            "nickname": "树拍易购群管家29",
+            "password": "481546c097d96cf6d4869df0716b5016",
+            "salt": "UwOYlJ",
+            "email": "",
+            "mobile": "16223055732",
+            "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+            "level": 0,
+            "gender": 0,
+            "birthday": null,
+            "bio": "",
+            "money": "0.00",
+            "score": 0,
+            "credit": "0.0000",
+            "cash": "0.00",
+            "bindshop": 0,
+            "bindtime": 0,
+            "recommend": 0,
+            "agent": 0,
+            "agent_area": "",
+            "province_id": 0,
+            "city_id": 0,
+            "area_id": 0,
+            "submchid": "",
+            "wxSubMchId": "",
+            "lstypes": "1",
+            "recommend_id": 0,
+            "successions": 1,
+            "maxsuccessions": 1,
+            "prevtime": 1760845528,
+            "logintime": 1760845545,
+            "loginip": "45.201.141.219",
+            "loginfailure": 0,
+            "joinip": "45.201.141.219",
+            "jointime": 1760845528,
+            "createtime": 1760845528,
+            "updatetime": 1760845545,
+            "token": "7acd6bab-7b43-4303-aaa8-70f2381fbcf9",
+            "status": "normal",
+            "verification": {
+              "email": 0,
+              "mobile": 0
+            },
+            "market_cash": "0.00",
+            "is_change": 0,
+            "is_tmp": 0,
+            "platform": "",
+            "zfbSubMchId": "",
+            "freeze": "0.00",
+            "bind_from_type": 0,
+            "is_auth": 0,
+            "idcard_front_image": null,
+            "idcard_back_image": null,
+            "idcard": null,
+            "realname": null,
+            "tree_coin": 0,
+            "follows": 0,
+            "fans": 0,
+            "is_xwup": 0,
+            "auth_openid": "",
+            "hks_openid": "",
+            "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk2MjUsInVzZXJfaWQiOjU4NjgzMTUsInB3ZCI6IjQ4MTU0NmMwOTdkOTZjZjZkNDg2OWRmMDcxNmI1MDE2In0.aaFSrdejzzBvnVgGY7bR7yfsjNncnof3Bmfgh8sVU7E",
+            "url": "/u/5868315"
+          },
+          "time": 1761737625
+        },
+        "property_my": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "wait_total": "0",
+              "wait_money": "0.00",
+              "wait_cash": "0.00",
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1761667200,
+                "end": 1761753600
+              },
+              "yesterday": {
+                "begin": 1761580800,
+                "end": 1761667200
+              },
+              "month": {
+                "begin": 1759248000,
+                "end": 1761926399
+              }
+            }
+          },
+          "time": 1761737625
+        },
+        "property_detail": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "detail": {
+              "today_cash_total": "0.00",
+              "today_revenue_total": "0.00",
+              "area_cash_total": "0.00",
+              "area_revenue_total": "0.00",
+              "yiye_cash_total": "0.00",
+              "yiye_revenue_total": "0.00",
+              "share_cash_total": "0.00",
+              "share_revenue_total": "0.00",
+              "shop_cash_total": "0.00",
+              "shop_revenue_total": "0.00",
+              "live_cash_total": "0.00",
+              "today_total": "0.00"
+            },
+            "dataTime": {
+              "today": {
+                "begin": 1761667200,
+                "end": 1761753600
+              },
+              "yesterday": {
+                "begin": 1761580800,
+                "end": 1761667200
+              },
+              "month": {
+                "begin": 1759248000,
+                "end": 1761926399
+              }
+            }
+          },
+          "time": 1761737626
+        },
+        "pay_log_share": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737626
+        },
+        "pay_log_agent": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737626
+        },
+        "cash_order": {
+          "code": 1,
+          "msg": "操作成功",
+          "time": "1761737627",
+          "data": {
+            "list": [],
+            "page": "1"
+          }
+        },
+        "live_order": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "list": []
+          },
+          "time": 1761737628
+        },
+        "recommend_shop": {
+          "code": 1,
+          "msg": "ok",
+          "time": "1761737628",
+          "data": {
+            "list": [],
+            "total": 0
+          }
+        },
+        "live_user_auth": {
+          "code": 1,
+          "msg": "ok",
+          "data": {
+            "is_auth": 0,
+            "realname": "",
+            "idcard": "",
+            "url": "/u/"
+          },
+          "time": 1761737628
+        }
+      },
+      "errors": {},
+      "collected_at": "2025-10-29T11:33:47.599Z",
+      "total_apis": 9,
+      "success_count": 9,
+      "error_count": 0
+    },
+    "loginHistory": [
+      {
+        "timestamp": "2025-10-29T11:33:47.602Z",
+        "data": {
+          "results": {
+            "user_detail": {
+              "code": 1,
+              "msg": "获取成功！",
+              "data": {
+                "id": 5868315,
+                "group_id": 0,
+                "username": "16223055732",
+                "nickname": "树拍易购群管家29",
+                "password": "481546c097d96cf6d4869df0716b5016",
+                "salt": "UwOYlJ",
+                "email": "",
+                "mobile": "16223055732",
+                "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+                "level": 0,
+                "gender": 0,
+                "birthday": null,
+                "bio": "",
+                "money": "0.00",
+                "score": 0,
+                "credit": "0.0000",
+                "cash": "0.00",
+                "bindshop": 0,
+                "bindtime": 0,
+                "recommend": 0,
+                "agent": 0,
+                "agent_area": "",
+                "province_id": 0,
+                "city_id": 0,
+                "area_id": 0,
+                "submchid": "",
+                "wxSubMchId": "",
+                "lstypes": "1",
+                "recommend_id": 0,
+                "successions": 1,
+                "maxsuccessions": 1,
+                "prevtime": 1760845528,
+                "logintime": 1760845545,
+                "loginip": "45.201.141.219",
+                "loginfailure": 0,
+                "joinip": "45.201.141.219",
+                "jointime": 1760845528,
+                "createtime": 1760845528,
+                "updatetime": 1760845545,
+                "token": "7acd6bab-7b43-4303-aaa8-70f2381fbcf9",
+                "status": "normal",
+                "verification": {
+                  "email": 0,
+                  "mobile": 0
+                },
+                "market_cash": "0.00",
+                "is_change": 0,
+                "is_tmp": 0,
+                "platform": "",
+                "zfbSubMchId": "",
+                "freeze": "0.00",
+                "bind_from_type": 0,
+                "is_auth": 0,
+                "idcard_front_image": null,
+                "idcard_back_image": null,
+                "idcard": null,
+                "realname": null,
+                "tree_coin": 0,
+                "follows": 0,
+                "fans": 0,
+                "is_xwup": 0,
+                "auth_openid": "",
+                "hks_openid": "",
+                "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk2MjUsInVzZXJfaWQiOjU4NjgzMTUsInB3ZCI6IjQ4MTU0NmMwOTdkOTZjZjZkNDg2OWRmMDcxNmI1MDE2In0.aaFSrdejzzBvnVgGY7bR7yfsjNncnof3Bmfgh8sVU7E",
+                "url": "/u/5868315"
+              },
+              "time": 1761737625
+            },
+            "property_my": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "wait_total": "0",
+                  "wait_money": "0.00",
+                  "wait_cash": "0.00",
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1761667200,
+                    "end": 1761753600
+                  },
+                  "yesterday": {
+                    "begin": 1761580800,
+                    "end": 1761667200
+                  },
+                  "month": {
+                    "begin": 1759248000,
+                    "end": 1761926399
+                  }
+                }
+              },
+              "time": 1761737625
+            },
+            "property_detail": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "detail": {
+                  "today_cash_total": "0.00",
+                  "today_revenue_total": "0.00",
+                  "area_cash_total": "0.00",
+                  "area_revenue_total": "0.00",
+                  "yiye_cash_total": "0.00",
+                  "yiye_revenue_total": "0.00",
+                  "share_cash_total": "0.00",
+                  "share_revenue_total": "0.00",
+                  "shop_cash_total": "0.00",
+                  "shop_revenue_total": "0.00",
+                  "live_cash_total": "0.00",
+                  "today_total": "0.00"
+                },
+                "dataTime": {
+                  "today": {
+                    "begin": 1761667200,
+                    "end": 1761753600
+                  },
+                  "yesterday": {
+                    "begin": 1761580800,
+                    "end": 1761667200
+                  },
+                  "month": {
+                    "begin": 1759248000,
+                    "end": 1761926399
+                  }
+                }
+              },
+              "time": 1761737626
+            },
+            "pay_log_share": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737626
+            },
+            "pay_log_agent": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737626
+            },
+            "cash_order": {
+              "code": 1,
+              "msg": "操作成功",
+              "time": "1761737627",
+              "data": {
+                "list": [],
+                "page": "1"
+              }
+            },
+            "live_order": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "list": []
+              },
+              "time": 1761737628
+            },
+            "recommend_shop": {
+              "code": 1,
+              "msg": "ok",
+              "time": "1761737628",
+              "data": {
+                "list": [],
+                "total": 0
+              }
+            },
+            "live_user_auth": {
+              "code": 1,
+              "msg": "ok",
+              "data": {
+                "is_auth": 0,
+                "realname": "",
+                "idcard": "",
+                "url": "/u/"
+              },
+              "time": 1761737628
+            }
+          },
+          "errors": {},
+          "collected_at": "2025-10-29T11:33:47.599Z",
+          "total_apis": 9,
+          "success_count": 9,
+          "error_count": 0
+        }
+      }
+    ],
+    "lastUpdated": "2025-10-29T11:33:47.602Z",
+    "totalLogins": 1,
+    "firstLogin": "2025-10-29T11:33:47.603Z"
+  }
+}

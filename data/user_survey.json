@@ -1,0 +1,154 @@
+{
+  "survey_1762202304956_73mofho": {
+    "surveyId": "survey_1762202304956_73mofho",
+    "q1": "D",
+    "q2": "2",
+    "q3": [
+      "A"
+    ],
+    "q4": "23",
+    "q5": [
+      "2"
+    ],
+    "q6": "D",
+    "q7": [
+      "E"
+    ],
+    "q8": "0",
+    "q9": "32",
+    "submittedAt": "2025-11-03T20:38:24.956Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1",
+    "status": "completed",
+    "createdAt": "2025-11-03T20:38:24.956Z",
+    "updatedAt": "2025-11-03T20:38:24.991Z"
+  },
+  "opinion_1762206378558_tu9vdhy": {
+    "opinionId": "opinion_1762206378558_tu9vdhy",
+    "type": "opinion-collection",
+    "userType": "operator",
+    "q1": "5",
+    "q2": [
+      "A",
+      "B"
+    ],
+    "q3": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "q3Other": "",
+    "q4": [
+      "0",
+      "1",
+      "2"
+    ],
+    "q5": "5",
+    "q6": "5",
+    "q7": [
+      "A"
+    ],
+    "submittedAt": "2025-11-03T21:46:18.558Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1",
+    "status": "completed",
+    "createdAt": "2025-11-03T21:46:18.558Z",
+    "updatedAt": "2025-11-03T21:46:18.593Z"
+  },
+  "survey_1762222554944_sz73k47": {
+    "surveyId": "survey_1762222554944_sz73k47",
+    "userType": "consumer",
+    "q1": "A",
+    "q2": "1",
+    "q3": [
+      "A"
+    ],
+    "q4": "1",
+    "q5": [
+      "3"
+    ],
+    "q6": "B",
+    "q7": [
+      "B"
+    ],
+    "q8": "1",
+    "q9": "1",
+    "submittedAt": "2025-11-04T02:15:54.945Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36",
+    "status": "completed",
+    "createdAt": "2025-11-04T02:15:54.945Z",
+    "updatedAt": "2025-11-04T02:15:54.948Z"
+  },
+  "opinion_1762222677738_inowoec": {
+    "opinionId": "opinion_1762222677738_inowoec",
+    "type": "opinion-collection",
+    "userType": "operator",
+    "q1": "1",
+    "q2": [
+      "A",
+      "D"
+    ],
+    "q3": [
+      "B"
+    ],
+    "q4": [
+      "1",
+      "2",
+      "3"
+    ],
+    "q5": "1",
+    "q6": "1",
+    "q7": [
+      "A"
+    ],
+    "submittedAt": "2025-11-04T02:17:57.738Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36",
+    "status": "completed",
+    "createdAt": "2025-11-04T02:17:57.738Z",
+    "updatedAt": "2025-11-04T02:17:57.742Z"
+  },
+  "survey_1762225625278_72r5lnr": {
+    "surveyId": "survey_1762225625278_72r5lnr",
+    "userType": "consumer",
+    "q1": "A",
+    "q2": "1",
+    "q3": [
+      "B"
+    ],
+    "q4": "1",
+    "q5": [
+      "0"
+    ],
+    "q6": "B",
+    "q7": [
+      "A"
+    ],
+    "q8": "1",
+    "q9": "1",
+    "submittedAt": "2025-11-04T03:07:05.278Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "status": "completed",
+    "createdAt": "2025-11-04T03:07:05.278Z",
+    "updatedAt": "2025-11-04T03:07:05.283Z"
+  },
+  "opinion_1762225680955_eg23wvf": {
+    "opinionId": "opinion_1762225680955_eg23wvf",
+    "type": "opinion-collection",
+    "selectedDirections": [
+      "direction2"
+    ],
+    "userType": "operator",
+    "direction2": "6",
+    "freeText": "7",
+    "submittedAt": "2025-11-04T03:08:00.955Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "status": "completed",
+    "createdAt": "2025-11-04T03:08:00.955Z",
+    "updatedAt": "2025-11-04T03:08:00.960Z"
+  }
+}

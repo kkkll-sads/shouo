@@ -1,0 +1,166 @@
+// 树拍易购用户基本信息文件
+// 自动生成时间: 2025/11/6 16:01:31
+// 文件说明: 包含用户登录时的基本信息和登录记录
+// 数据结构: 用户数组，每个用户包含基本信息和登录详情
+
+
+// 用户字段说明:
+// - id: 用户ID
+// - username: 用户名（通常是手机号）
+// - nickname: 用户昵称
+// - mobile: 手机号
+// - avatar: 头像URL
+// - gender: 性别（0=未设置，1=男，2=女）
+// - birthday: 生日
+// - bio: 个人简介
+// - score: 积分
+// - agent: 代理等级
+// - money: 余额
+// - credit: 信用值
+// - cash: 现金
+// - level: 用户等级
+// - createtime: 创建时间（时间戳）
+// - updatetime: 更新时间（时间戳）
+// - logintime: 登录时间（时间戳）
+// - prevtime: 上次登录时间（时间戳）
+// - status: 用户状态
+// - is_tmp: 是否临时用户
+// - verification: 验证状态（邮箱、手机）
+// - token: 普通Token
+// - jwtToken: JWT Token
+// - user_id: 用户ID（与id相同）
+// - im_accid: IM账号ID
+// - im_token: IM Token
+// - login_timestamp: 登录时间戳
+// - login_type: 登录类型（password=密码登录，sms=验证码登录）
+// - device_info: 设备信息
+// - userInputPassword: 用户实际输入的密码
+
+[
+  {
+    "id": 5868314,
+    "username": "16223053510",
+    "nickname": "树拍易购群管家311",
+    "mobile": "16223053510",
+    "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+    "gender": 0,
+    "birthday": null,
+    "bio": "",
+    "score": 0,
+    "agent": 0,
+    "createtime": 1760845525,
+    "token": "e528489a-ea5b-42c9-ae81-27e05ec592a2",
+    "is_tmp": 0,
+    "shopname": "",
+    "shop_avatar": "",
+    "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk2OTgsInVzZXJfaWQiOjU4NjgzMTQsInB3ZCI6ImNmODgzYzdiYzk2Zjc0YjAzZjVjZDYzNGE5YjdkNTYyIn0.H3hP7RzZqcaCiC0xBt_soEsa8baS8jNZBKbEiY3zrgc",
+    "user_id": 5868314,
+    "im_accid": "5868314",
+    "im_token": "2463c00cd9b93b7f182e689d82b919dc",
+    "userInputPassword": "aa123123",
+    "login_timestamp": 1761737697530,
+    "login_type": "password",
+    "device_info": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "id": 5868305,
+    "username": "13044450063",
+    "nickname": "树拍易购群管家211",
+    "mobile": "13044450063",
+    "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+    "gender": 0,
+    "birthday": null,
+    "bio": "",
+    "score": 0,
+    "agent": 0,
+    "createtime": 1760844882,
+    "token": "178bc8d6-26fb-4a69-9351-7508f703432d",
+    "is_tmp": 0,
+    "shopname": "",
+    "shop_avatar": "",
+    "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQzMjk4OTksInVzZXJfaWQiOjU4NjgzMDUsInB3ZCI6ImFhMGViMjYwOGMzNzNkYzUzOWYyNTYxN2E1NDkxYjZkIn0.akf78EdfSiWmvIup2yRJ7oB_-yjhXeyEbwA0m5_iijM",
+    "user_id": 5868305,
+    "im_accid": "5868305",
+    "im_token": "0a5b24ed7462ca4e6453b05c57ea4d64",
+    "userInputPassword": "aa123123",
+    "login_timestamp": 1761737898277,
+    "login_type": "password",
+    "device_info": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Mobile Safari/537.36"
+  },
+  {
+    "id": 5868246,
+    "username": "16223054421",
+    "nickname": "娴嬭瘯鐢ㄦ埛2",
+    "mobile": "16223054421",
+    "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+    "gender": 0,
+    "birthday": null,
+    "bio": "",
+    "score": 0,
+    "agent": 0,
+    "createtime": 1760840521,
+    "token": "3af0f8d3-ed69-41d7-adc9-cbeaf2af2c3c",
+    "is_tmp": 0,
+    "shopname": "",
+    "shop_avatar": "",
+    "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDU0NTQsInVzZXJfaWQiOjU4NjgyNDYsInB3ZCI6IjBlODhjYmJiODlmMDZkMDcwNGQ3MjkxZTQ0ZTIzY2MyIn0.cOnxPssjlXbGJuQAZWQKEmklpOtDWpLJKUqrw0QgmD4",
+    "user_id": 5868246,
+    "im_accid": "5868246",
+    "im_token": "6f5b95eb8ee1209a5598fa19162bef15",
+    "userInputPassword": "aa1231231",
+    "login_timestamp": 1762053453637,
+    "login_type": "register",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "updatetime": 1762053453
+  },
+  {
+    "id": 2881083,
+    "username": "18221293639",
+    "nickname": "182****3639",
+    "mobile": "18221293639",
+    "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+    "gender": 0,
+    "birthday": null,
+    "bio": "",
+    "score": 0,
+    "agent": 0,
+    "createtime": 1746447552,
+    "token": "51892204-6deb-47a1-bcf2-cf231f51e96c",
+    "is_tmp": 0,
+    "shopname": "",
+    "shop_avatar": "",
+    "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjQ2NDQ3MTMsInVzZXJfaWQiOjI4ODEwODMsInB3ZCI6IjEwMWJjNWZiNTI3MmZkOTU4Y2I5OTE2MDA1YTEzODBlIn0.OQjkIBmtS3U5mb16jFKg-bFPBK2-h4lY2fZt8wMEYtY",
+    "user_id": 2881083,
+    "im_accid": "2881083",
+    "im_token": "556441dfd3ec00cc89f26e014483cced",
+    "userInputPassword": "199261",
+    "login_timestamp": 1762052712818,
+    "login_type": "password",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"
+  },
+  {
+    "id": 5868225,
+    "username": "17028129202",
+    "nickname": "树拍易购客服4号",
+    "mobile": "17028129202",
+    "avatar": "https://file.sdskpm.net/uploads/20240920/5e103ac344c1a0ad8e0647d132bc3bde.png",
+    "gender": 0,
+    "birthday": null,
+    "bio": "null",
+    "score": 0,
+    "agent": 0,
+    "createtime": 1760705250,
+    "token": "0909f908-2c5e-4ae0-9454-016ef4ffc4f3",
+    "is_tmp": 0,
+    "shopname": "",
+    "shop_avatar": "",
+    "jwtToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjUwMDgwOTMsInVzZXJfaWQiOjU4NjgyMjUsInB3ZCI6IjQ2ZTMxMTA0OWU0YzliZmU2ZTYwYmJkYzYyYmFhMWEyIn0.OUhtLw3tXZsIIITRt-E4uEs6HloYyhvlbRENQR0oDnc",
+    "user_id": 5868225,
+    "im_accid": "5868225",
+    "im_token": "5da7124d2afb3c6580f2a49330c788b1",
+    "userInputPassword": "aa123123",
+    "login_timestamp": 1762416091815,
+    "login_type": "password",
+    "device_info": "Mozilla/5.0 (Linux; Android 8.0.0; SM-G955U Build/R16NW) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36"
+  }
+]
